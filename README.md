@@ -51,10 +51,16 @@ This SQL analysis explores sales performance, monthly revenue trends, and revenu
 
 ---
 
-##💡 Overall Business Takeaway
+## 💡 Overall Business Takeaway
 
 The analysis indicates that the store maintained relatively stable revenue performance and a diversified product category mix during the first months of 2018.
 
 Although the initial MoM analysis suggested a substantial revenue decline in May, adjusting for incomplete reporting periods revealed that May's MTD performance was nearly unchanged compared with April.
 
 More importantly, the project demonstrates how data quality validation, appropriate KPI definitions, and business-context awareness are essential for transforming raw transactional data into reliable and actionable insights.
+
+---
+
+## Data schema
+
+<img src='database/Schema.png' width=800>
