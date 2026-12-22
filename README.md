@@ -8,4 +8,4 @@ This SQL analysis explores sales performance, monthly revenue trends, and revenu
 * **Data Quality:** Identified missing sales dates and implemented validation checks for NULL values, invalid date formats, and revenue contribution percentages.
 * **Analytical Approach:** Applied SQL joins, aggregations, Common Table Expressions (CTEs), and window functions to transform transactional data into business-oriented metrics.
 
-**Key Takeaway:** Accurate sales analysis requires not only calculating business KPIs but also validating data completeness, handling missing values, and ensuring fair comparisons across reporting periods.
+> **Key Takeaway:** Accurate sales analysis requires not only calculating business KPIs but also validating data completeness, handling missing values, and ensuring fair comparisons across reporting periods.
